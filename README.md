@@ -204,7 +204,7 @@ source /cadence/install/cshrc (mention the path of the tools)
 (The path of cshrc could vary depending on the installation destination)
 
 After this, you can see the window like below
-<img width="1920" height="1200" alt="Screenshot 2026-10-31 155054" src="https://github.com/user-attachments/assets/68308d27-da0d-4d6d-bbb6-c5e8d05c06c2" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/1024d965-74c8-4763-b094-0d005d6b96b2" />
 
 
 ## To Launch the Simulation tool
@@ -218,7 +218,8 @@ or
 It will invoke the nclaunch window for functional simulation. We can compile, elaborate and simulate it using Multiple Steps.
 
 ## Setting Multi-step simulation
-<img width="1920" height="1200" alt="Screenshot 2026-10-31 155026" src="https://github.com/user-attachments/assets/2845c324-b5eb-4de8-9a5e-4edfa5b6a0cf" />
+<img width="1913" height="1198" alt="image" src="https://github.com/user-attachments/assets/efd31507-5908-4885-9a5e-5cc3aadc2176" />
+
 
 
 Select Multiple Step and then select “Create cds.lib File” as shown in the figure below
@@ -234,8 +235,8 @@ Select “Don’t include any libraries (verilog design)” from “New cds.lib 
 We are simulating a verilog design without using any libraries
 
 Click “OK” in the “nclaunch: Open Design Directory” window, as shown in the figure below
-<img width="1920" height="1200" alt="Screenshot 2026-10-31 155129" src="https://github.com/user-attachments/assets/bc4ce54d-6279-4d7f-80b1-9ae74483904f" />
 
+<img width="1915" height="1198" alt="image" src="https://github.com/user-attachments/assets/4c0683cb-012d-43b4-868d-35c3761aba5d" />
 
 #### Fig 2: Selection of Don’t include any libraries
 An ‘NCLaunch window’ appears as shown in the figure below
@@ -245,10 +246,10 @@ Left side, you can see the HDL files. The right side of the window has Worklib a
 Worklib is the directory where all the compiled codes are stored, while Snapshot will have the output of elaboration, which in turn goes for simulation.
 
 To perform the function simulation, the following three steps are involved: Compilation, Elaboration and Simulation.
+<img width="1913" height="1198" alt="image" src="https://github.com/user-attachments/assets/52be078f-1595-4859-abdf-58d5faf1c63c" />
 
 #### Fig 3: Nclaunch Window
 
-<img width="1920" height="1200" alt="Screenshot 2026-10-31 155155" src="https://github.com/user-attachments/assets/50974810-9342-4a18-9bb9-5050a3e64e31" />
 
 
 
@@ -272,7 +273,7 @@ Left side select the file and in Tools: launch verilog compiler with current sel
 
 Worklib is the directory where all the compiled codes are stored while Snapshot will have output of elaboration which in turn goes for simulation
 
-<img width="1920" height="1200" alt="Screenshot 2026-10-31 155310" src="https://github.com/user-attachments/assets/4b582561-3cef-4a91-9a16-6d01e5118778" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/4ae59ad8-31d8-40d4-aa1d-8bf5b5a561c7" />
 
 #### Fig 4: Compiled database in WorkLib
 After compilation, it will come under worklib. You can see on the right side window
@@ -303,6 +304,8 @@ Outputs: Elaborate database updated in the mapped library if successful, generat
 5.It also establishes net connectivity and prepares all of this for simulation
 
 After elaboration, the file will come under snapshot. Select the test bench and simulate it.
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/81534c23-e2c2-45fd-8a71-60a6ddd2120c" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/217b09c2-fdd2-4b8d-8a02-f1d7f4b72bb1" />
 
 #### Fig 5: Elaboration Launch Option
 
@@ -316,14 +319,15 @@ Outputs: Simulation log file, waveforms for debugging
 Simulations allow dumping design and test bench signals into a waveform
 
 Steps for simulation – Run the simulation command with simulator options
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/e4491ecd-e98e-45d2-9138-96bb9352f678" />
+<img width="1918" height="1197" alt="image" src="https://github.com/user-attachments/assets/86d9afc9-6e74-4c43-a704-2d9eadccc466" />
 
 #### Fig 6: Design Browser window for simulation
-<img width="1920" height="1200" alt="Screenshot 2026-10-31 155418" src="https://github.com/user-attachments/assets/69051c88-5651-442d-b989-17c3d3c9b91f" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/db7ad4f9-3cdb-44d1-97f4-c3c4b7fd0701" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/1d3aa0a0-d9ff-4f62-bb01-a5bd89141d1b" />
 
 
 #### Fig 7: Simulation Waveform Window
-<img width="1920" height="1200" alt="Screenshot 2026-10-31 161032" src="https://github.com/user-attachments/assets/e11b13ed-5c1e-48a0-9b38-6284b63f8be8" />
-
 
 Synthesis requires three files as follows,
 
@@ -344,18 +348,24 @@ The Liberty files are present in the library path,
 • The tool used for Synthesis is “Genus”. Hence, type “genus -gui” to open the tool.
 
 • Genus Script file with .tcl file Extension commands are executed one by one to synthesize the netlist. Or use source run.tcl command in the terminal window to view the netlist, and a log file will be created in the working folder.
+<img width="1916" height="1193" alt="image" src="https://github.com/user-attachments/assets/9ff4dd97-70ea-4533-9d82-11dcc309d277" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/2c1453ad-4f28-4b08-8b02-eec3d731a014" />
 
 #### Fig 8: Synthesis RTL Schematic using case and ifelseif construct
-<img width="1920" height="1200" alt="Screenshot 2026-10-31 162102" src="https://github.com/user-attachments/assets/58303310-6191-4213-987c-dc13e021bfa5" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/11fee9db-42fe-4ee0-8f07-d7e4051f5113" />
+<img width="1918" height="1195" alt="image" src="https://github.com/user-attachments/assets/2eb9dbb3-43aa-4f48-9a36-1984b9d66248" />
 
 #### Fig 9: Area report of case and ifelseif construct
-<img width="1920" height="1200" alt="Screenshot 2026-10-31 162157" src="https://github.com/user-attachments/assets/114fa1e7-12c5-4322-a3b2-36a6a8a0cd8d" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/8424c650-5ad1-4383-a3af-12ac2209db72" />
+
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/df05b6e7-d4e8-41f5-a07f-0d7910fc4f0b" />
 
 #### Fig 10: Power Report of case and ifelseif construct
+<img width="1917" height="1196" alt="image" src="https://github.com/user-attachments/assets/2795ae7e-7fe1-4519-80d6-1ec5093bac25" />
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/c8c509e1-9b8e-4d70-aaf3-23d3dc070d1e" />
 
 #### Fig 11: Timing Report of case and ifelseif construct
 
-#### Fig 12: Tabulate Area,Power and Timing Report Comparision of ALU using case and ifelseif construct
 
 ## Result
 The 32-bit ALU implemented using behavioural case statements and if–elseif constructs was successfully verified under Incisive (ncvlog/ncsim) for all tested vectors. Both implementations were functionally correct and synthesizable. Synthesis using Cadence Genus generated gate-level netlists along with area, timing, and power reports.
