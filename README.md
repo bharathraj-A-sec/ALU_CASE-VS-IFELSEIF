@@ -361,12 +361,7 @@ The Liberty files are present in the library path,
 <img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/df05b6e7-d4e8-41f5-a07f-0d7910fc4f0b" />
 
 #### Fig 10: Power Report of case and ifelseif construct
-<img width="1917" height="1196" alt="image" src="https://github.com/user-attachments/assets/2795ae7e-7fe1-4519-80d6-1ec5093bac25" />
-<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/c8c509e1-9b8e-4d70-aaf3-23d3dc070d1e" />
-
-#### Fig 11: Timing Report of case and ifelseif construct
-
 
 ## Result
-The 32-bit ALU implemented using behavioural case statements and if–elseif constructs was successfully verified under Incisive (ncvlog/ncsim) for all tested vectors. Both implementations were functionally correct and synthesizable. Synthesis using Cadence Genus generated gate-level netlists along with area, timing, and power reports.
-A comparative analysis revealed that the case-statement-based ALU resulted in slightly lower area and better timing performance, while the if–elseif-based ALU exhibited higher logic complexity and marginally increased delay due to sequential decision evaluation. Both designs, however, produced identical functional outputs.
+The 32-bit ALU implemented using behavioural case statements and if–elseif constructs was successfully verified under Incisive (ncvlog/ncsim) for all tested vectors. Both implementations were functionally correct and synthesizable. Synthesis using Cadence Genus generated gate-level netlists along with area, and power reports.
+A comparative analysis revealed that the case-statement-based ALU resulted in equal area with if-statement based ALU area.
